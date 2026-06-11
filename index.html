@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-TW">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>10秒倒數</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Share+Tech+Mono&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <canvas id="particle-canvas"></canvas>
+
+        <div class="app-container">
+            <div class="main-panel">
+                <svg class="progress-svg" viewBox="0 0 220 220">
+                    <circle class="track" cx="110" cy="110" r="95"></circle>
+                    <circle
+                        class="progress-bar"
+                        cx="110"
+                        cy="110"
+                        r="95"
+                    ></circle>
+                </svg>
+                <div class="time-delivery">
+                    <span id="digital-timer">10</span>
+                    <span id="ms-timer">.00</span>
+                </div>
+            </div>
+
+            <div class="status-hud">
+                <div id="status-text">SYSTEM READY</div>
+                <div class="progress-percentage" id="percent-text">100%</div>
+            </div>
+
+            <div class="control-row">
+                <button id="ctrl-start" class="glow-button primary">
+                    LAUNCH
+                </button>
+                <button id="ctrl-abort" class="glow-button secondary" disabled>
+                    ABORT
+                </button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
